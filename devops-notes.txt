@@ -1,0 +1,10 @@
+My DevOps Learning Journey
+
+Day 1:
+I learned Linux and Terminal basics.
+
+Day 2:
+I learned Git and GitHub.
+
+My Goal:
+Become a DevOps Engineer.
